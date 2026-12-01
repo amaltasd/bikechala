@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#090d16"/><stop offset="100%" stop-color="#131c2e"/></linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#475569"/><stop offset="100%" stop-color="#64748b"/></linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#a855f7"/></linearGradient>
+  </defs>
+  <rect width="1200" height="740" fill="url(#bg)" rx="16"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#0284c7" rx="2"/>
+  <text x="60" y="56" fill="#f8fafc" font-size="26" font-weight="800" letter-spacing="1">BMW M 1000 RR <tspan fill="#38bdf8">— INDIA LAUNCH</tspan></text>
+  <text x="60" y="86" fill="#94a3b8" font-size="15">Launched 28 November 2026 at ₹59.90 lakh ex-showroom (CBU). M Competition Package now standard.</text>
+  <line x1="60" y1="106" x2="1140" y2="106" stroke="#334155" stroke-width="1"/>
+  <g transform="translate(60.0,135)">
+    <rect width="528.0" height="160" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="20" y="18" width="90" height="26" rx="6" fill="url(#a)"/>
+    <text x="32" y="36" fill="#fff" font-size="12" font-weight="800">PRICE</text>
+    <text x="20" y="78" fill="#fff" font-size="21" font-weight="700">₹59.90 lakh</text>
+    <text x="20" y="106" fill="#cbd5e1" font-size="14">BMW Motorrad&#x27;s most expensive bike in India</text>
+    <text x="20" y="130" fill="#94a3b8" font-size="13">Fully imported (CBU) · bookings open</text>
+  </g>
+  <g transform="translate(612.0,135)">
+    <rect width="528.0" height="160" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="20" y="18" width="90" height="26" rx="6" fill="url(#a)"/>
+    <text x="32" y="36" fill="#fff" font-size="12" font-weight="800">ENGINE</text>
+    <text x="20" y="78" fill="#fff" font-size="21" font-weight="700">218 hp · 113 Nm</text>
+    <text x="20" y="106" fill="#cbd5e1" font-size="14">999cc inline-four · 14,500 rpm / 11,100 rpm</text>
+    <text x="20" y="130" fill="#94a3b8" font-size="13">+6 hp over the outgoing model · titanium valves</text>
+  </g>
+  <g transform="translate(60.0,319)">
+    <rect width="528.0" height="160" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <rect x="20" y="18" width="90" height="26" rx="6" fill="url(#c)"/>
+    <text x="32" y="36" fill="#fff" font-size="12" font-weight="800">CHASSIS</text>
+    <text x="20" y="78" fill="#fff" font-size="21" font-weight="700">194 kg · 16.5 L</text>
+    <text x="20" y="106" fill="#cbd5e1" font-size="14">Unladen weight · fuel tank</text>
+    <text x="20" y="130" fill="#94a3b8" font-size="13">Seat height 865 mm · 45 mm fully adjustable fork</text>
+  </g>
+  <g transform="translate(612.0,319)">
+    <rect width="528.0" height="160" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <rect x="20" y="18" width="114" height="26" rx="6" fill="url(#c)"/>
+    <text x="32" y="36" fill="#fff" font-size="12" font-weight="800">AERO &amp; TECH</text>
+    <text x="20" y="78" fill="#fff" font-size="21" font-weight="700">M Winglets 3.0</text>
+    <text x="20" y="106" fill="#cbd5e1" font-size="14">Carbon winglets for more downforce</text>
+    <text x="20" y="130" fill="#94a3b8" font-size="13">Slide Control · Brake Slide Assist · Slick ABS</text>
+  </g>
+  <text x="60" y="545" fill="#f1f5f9" font-size="18" font-weight="700">Price vs other litre-class bikes on BikeChala (ex-showroom)</text>
+  <text x="60" y="592" fill="#cbd5e1" font-size="15" font-weight="700">BMW M 1000 RR</text>
+  <rect x="300" y="577" width="640" height="20" rx="5" fill="url(#a)"/><text x="950" y="592" fill="#e2e8f0" font-size="13" font-weight="700">₹59.90 lakh</text>
+  <text x="60" y="632" fill="#cbd5e1" font-size="15" font-weight="700">BMW S 1000 RR</text>
+  <rect x="300" y="617" width="254" height="20" rx="5" fill="url(#b)"/><text x="564" y="632" fill="#e2e8f0" font-size="13" font-weight="700">₹23.75 lakh</text>
+  <text x="60" y="672" fill="#cbd5e1" font-size="15" font-weight="700">Honda CBR1000RR-R SP</text>
+  <rect x="300" y="657" width="253" height="20" rx="5" fill="url(#b)"/><text x="563" y="672" fill="#e2e8f0" font-size="13" font-weight="700">₹23.72 lakh</text>
+  <text x="1140" y="716" fill="#64748b" font-size="13" text-anchor="end">BikeChala Analysis</text>
+</svg>

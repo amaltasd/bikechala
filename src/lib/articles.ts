@@ -17,6 +17,181 @@ const at = (iso: string) => new Date(`${iso}T09:00:00+05:30`).getTime();
  */
 export const articles: Article[] = [
   {
+    slug: 'royal-enfield-himalayan-750-launched-india-price-4-89-lakh-variants-specs-rivals',
+    title: 'Royal Enfield Himalayan 750 Launched at ₹4.89 Lakh: Variant-Wise Prices, 55 hp Twin, and How It Undercuts Every 750 Rival',
+    excerpt: 'The Himalayan 750 is on sale in India from ₹4,89,490 to ₹6,29,000 ex-showroom, under the BMW F 450 GS and less than half the price of a Transalp. Variant prices, specs, the UK price gap, and who should buy it.',
+    category: 'Market Analysis',
+    image: '/images/news/royal-enfield-himalayan-750-india-price-vs-rivals.svg',
+    author: 'BikeChala Team',
+    timestamp: new Date('2026-12-01T09:00:00+05:30').getTime(),
+    content: `**Royal Enfield has launched the Himalayan 750 in India at ₹4,89,490 (ex-showroom). The top Antarctic Silver version costs ₹6,29,000. The bike was launched on 27 November 2026 at Motoverse in Goa. It uses a new 743cc air/oil-cooled parallel-twin making 55 hp, and it is now Royal Enfield's most affordable 750. Bookings are open at dealers across India, and deliveries have started for riders who booked priority slots at Motoverse.**
+
+![Royal Enfield Himalayan 750 India ex-showroom price compared with Himalayan 450, KTM 390 Adventure S, BMW F 450 GS, Honda NX500, Suzuki V-Strom 800 DE and Honda Transalp | BikeChala Analysis](/images/news/royal-enfield-himalayan-750-india-price-vs-rivals.svg)
+
+## Himalayan 750 price list
+
+| Variant (colour) | Ex-showroom price |
+| :--- | :--- |
+| Aztec Green / Tectonic Black | ₹4,89,490 |
+| Viking Bronze / Siberia White | ₹5,14,495 |
+| Antarctic Silver | ₹6,29,000 |
+
+The Antarctic Silver is ₹1.40 lakh more than the base bike. In the UK, this version comes with GIVI luggage, so check with your dealer exactly what the Indian version includes before you pay for it.
+
+## The price is the story
+
+Earlier expectations ranged from ₹4 lakh to ₹5.5 lakh, and the base price lands near the middle of that range. Here is what it means against the bikes buyers will compare it with:
+
+- **₹1.81 lakh more than the [Himalayan 450](/bikes/royal-enfield/himalayan-450)**, for a twin-cylinder engine with about 15 hp more power.
+- **About ₹5,500 less than the [BMW F 450 GS](/bikes/bmw-motorrad/f-450-gs)**, even though the F 450 GS has a smaller engine.
+- **₹2.55 lakh less than the [Honda NX500](/bikes/honda/nx500)**.
+- **Less than half the price of the [Honda XL750 Transalp](/bikes/honda/xl750-transalp)** (₹13.20 lakh) and the [Suzuki V-Strom 800 DE](/bikes/suzuki/v-strom-800-de) (₹11.01 lakh).
+
+In the UK the Himalayan 750 starts at £6,999, about ₹8.92 lakh. The Indian price is roughly ₹4 lakh lower, because the bike is built here and avoids import costs.
+
+## Himalayan 750 specs
+
+| Spec | Himalayan 750 |
+| :--- | :--- |
+| Engine | 743cc air/oil-cooled parallel-twin |
+| Power and torque | 55 hp at 7,000 rpm, 63 Nm at 5,000 rpm |
+| Gearbox | 6-speed, slip-and-assist clutch |
+| Suspension | Showa USD fork, Showa monoshock, preload-adjustable |
+| Wheels and tyres | 19-inch front (110/80), 17-inch rear (150/70), tubeless |
+| Brakes | 280 mm front, 255 mm rear, dual-channel ABS |
+| Seat height | 815 mm |
+| Ground clearance | 205 mm |
+| Kerb weight | 224 kg |
+| Fuel tank | 17.8 litres |
+| Electronics | Road, Sport, Rain and Custom modes, switchable traction control, cruise control, 4-inch colour TFT with navigation |
+
+## Who should buy it
+
+- **Himalayan 450 owners who want to upgrade:** this is the obvious next step. You get twin-cylinder smoothness for highway touring and cruise control, and the riding position will feel familiar.
+- **Buyers deciding between it and the F 450 GS:** the Himalayan has more power and costs a little less, but the BMW weighs much less. If you ride a lot off-road, test-ride both.
+- **Riders who can't stretch to a Transalp or V-Strom:** the Himalayan 750 gives you most of the touring ability for less than half the money. The trade-off is around 35 hp less power and less sophisticated suspension.
+
+At 224 kg it's no lightweight, so if you're new to big bikes, practise slow-speed handling first. For the full upgrade picture, read our earlier [Himalayan 750 specs and UK price story](/news/royal-enfield-himalayan-750-specs-uk-price-india-launch-motoverse). Then use the [on-road price calculator](/tools/on-road-price-calculator) and [EMI calculator](/tools/emi-calculator) to see your real cost. You can also browse [all Royal Enfield bikes](/bikes/royal-enfield) or our [best adventure bikes](/best/best-cruiser-and-adventure-bikes).
+
+## FAQ
+
+**What is the Himalayan 750 price in India?** ₹4,89,490 to ₹6,29,000 ex-showroom.
+
+**How powerful is the Himalayan 750?** 55 hp at 7,000 rpm and 63 Nm at 5,000 rpm, from a 743cc parallel-twin.
+
+**Does it get cruise control?** Yes. It also gets switchable traction control and four riding modes.
+
+**What is the seat height?** 815 mm.
+
+**When do deliveries start?** Deliveries have begun for Motoverse priority bookings, and bookings are open at dealers.
+
+*Prices and specifications are as announced at launch. Rival prices are ex-showroom figures listed on BikeChala. Price differences and the INR conversion of the UK price are BikeChala calculations.*`,
+  },
+  {
+    slug: 'bmw-m-1000-rr-launched-india-price-59-90-lakh-218-hp-winglets-specs',
+    title: 'BMW M 1000 RR Launched in India at ₹59.90 Lakh: 218 hp, Carbon Winglets 3.0, M Competition Package Standard',
+    excerpt: 'The updated BMW M 1000 RR costs ₹59.90 lakh ex-showroom, making it BMW Motorrad\'s most expensive bike in India. It has 218 hp, 194 kg, new carbon winglets and a standard M Competition Package. Specs, what\'s new, and how it compares with the S 1000 RR.',
+    category: 'Market Analysis',
+    image: '/images/news/bmw-m-1000-rr-2026-india-launch-specs.svg',
+    author: 'BikeChala Team',
+    timestamp: new Date('2026-12-01T08:50:00+05:30').getTime(),
+    content: `**BMW Motorrad has launched the updated M 1000 RR in India at ₹59.90 lakh (ex-showroom). It arrives as a fully imported (CBU) bike and is now BMW's most expensive motorcycle on sale in India. Power rises by 6 hp to 218 hp, and the M Competition Package, previously an extra-cost version, is now standard. The bike was launched on 28 November 2026, and bookings are open at BMW Motorrad dealers.**
+
+![BMW M 1000 RR 2026 India launch: price, engine, chassis and aero highlights, plus price compared with the BMW S 1000 RR and Honda CBR1000RR-R SP | BikeChala Analysis](/images/news/bmw-m-1000-rr-2026-india-launch-specs.svg)
+
+## BMW M 1000 RR specs
+
+| Spec | M 1000 RR (2026) |
+| :--- | :--- |
+| Engine | 999cc inline-four |
+| Power | 218 hp at 14,500 rpm |
+| Torque | 113 Nm at 11,100 rpm |
+| Top speed | over 300 km/h (claimed) |
+| Unladen weight | 194 kg |
+| Fuel tank | 16.5 litres |
+| Seat height | 865 mm |
+| Front suspension | 45 mm fully adjustable USD fork, 120 mm travel |
+| Rear suspension | Fully adjustable monoshock, 118 mm travel |
+| Brakes | Twin 320 mm front discs, 220 mm rear disc |
+
+## What's new
+
+- **More power:** a revised cylinder head, titanium valves, a titanium exhaust and a shorter-throw M throttle (58-degree rotation) add 6 hp.
+- **M Winglets 3.0:** a redesigned front fairing with carbon-fibre winglets that BMW says add downforce.
+- **Chassis changes:** a new left-side engine mount and revised flex at the steering head.
+- **Electronics:** Dynamic Traction Control with Slide Control (which uses a steering-angle sensor), Brake Slide Assist in Race ABS Pro, and a new Slick ABS mode for track tyres. You also get Riding Modes Pro, engine-brake control, Hill Start Control Pro and cruise control.
+
+## M Competition Package, now standard
+
+It includes M carbon wheels and extra carbon parts, lighter M footrests, an M Endurance chain with DLC coating, a milled swingarm pivot and an activation code for the M GPS Laptrigger lap timer. When the M 1000 RR first launched in India in 2023 it started at ₹49 lakh, with the Competition version costing more. Bundling the package explains part of the jump to ₹59.90 lakh.
+
+## Is it worth ₹36 lakh more than an S 1000 RR?
+
+The [BMW S 1000 RR](/bikes/bmw-motorrad/s-1000-rr) costs ₹23.75 lakh, so the M 1000 RR is about ₹36 lakh more. That buys carbon wheels and bodywork, winglets, homologation-grade engine parts and track electronics. On the road, very few riders will be able to use the difference. The M 1000 RR is built for track days and for collectors. The [Honda CBR1000RR-R SP](/bikes/honda/cbr1000rr-r-sp) at ₹23.72 lakh is the other obvious alternative.
+
+**Ownership:** BMW gives a 3-year, unlimited-kilometre warranty, extendable to five years, plus 24x7 roadside assistance. Insurance on a ₹60 lakh bike will be a big yearly cost, so get a quote before you book. Use the [on-road price calculator](/tools/on-road-price-calculator) to see the full cost.
+
+## FAQ
+
+**What is the BMW M 1000 RR price in India?** ₹59.90 lakh ex-showroom.
+
+**How much power does it make?** 218 hp at 14,500 rpm and 113 Nm at 11,100 rpm.
+
+**Is the M Competition Package included?** Yes, it is now standard.
+
+**Is it locally assembled?** No. It is a fully imported (CBU) motorcycle.
+
+*Price and specifications are as announced at launch. Rival prices are ex-showroom figures listed on BikeChala. Price differences are BikeChala calculations.*`,
+  },
+  {
+    slug: 'november-2026-two-wheeler-sales-preview-hero-tvs-bajaj-royal-enfield-ather-estimates',
+    title: 'November 2026 Two-Wheeler Sales Preview: Market Seen Up 12–15% — TVS Closes In on Hero, Ather Up ~39%',
+    excerpt: 'Two-wheeler makers report November 2026 sales today. Estimates put TVS at about 6.15 lakh (+19%), within 34,000 units of Hero (~6.49 lakh), with Royal Enfield up about 18% and Ather up about 39%. Brand-wise estimates and what to watch.',
+    category: 'Market Analysis',
+    image: '/images/news/november-2026-two-wheeler-sales-estimates-preview.svg',
+    author: 'BikeChala Team',
+    timestamp: new Date('2026-12-01T08:40:00+05:30').getTime(),
+    content: `**Two-wheeler makers release their November 2026 sales today, 1 December. Estimates compiled ahead of the release point to two-wheeler dispatches growing 12–15% year-on-year, faster than passenger cars. The standout is TVS Motor. At an estimated 6.15 lakh units (+19%), it would finish within about 34,000 units of market leader Hero MotoCorp.**
+
+![Estimated November 2026 two-wheeler dispatches for Hero MotoCorp, TVS Motor, Bajaj Auto, Royal Enfield and Ather Energy compared with November 2025 | BikeChala Analysis](/images/news/november-2026-two-wheeler-sales-estimates-preview.svg)
+
+## Brand-wise November 2026 estimates
+
+| Company | Nov 2025 | Nov 2026 estimate | Expected growth |
+| :--- | :--- | :--- | :--- |
+| Hero MotoCorp | 6.04 lakh | ~6.49 lakh | +7% |
+| TVS Motor | 5.20 lakh | ~6.15 lakh | +19% |
+| Bajaj Auto | 4.53 lakh | ~5.10 lakh | +13% |
+| Royal Enfield | ~1.00 lakh | ~1.19 lakh | +18% |
+| Ather Energy | 23,700 | ~33,000 | +39% |
+
+These are estimates, not company figures. We will update this article with official numbers as each company reports them. Company totals can include exports, so read each release carefully before comparing brands.
+
+## What to watch
+
+**1. TVS vs Hero.** Hero is expected to grow only 7%, while TVS is expected to grow 19%. If the estimates hold, the gap between them narrows to about 34,000 units. Scooters are the main reason: in October, scooter dispatches grew about 31%. See our [SIAM October analysis](/news/siam-october-2026-two-wheeler-dispatches-25-78-lakh-scooters-surge-31-percent).
+
+**2. Royal Enfield's momentum.** About 1.19 lakh units would be one of its strongest Novembers. The Himalayan 750 launched on 27 November, too late to affect November's numbers.
+
+**3. Electric share.** Electric two-wheelers are expected to take about 6–7% of the market. Ather, at about 33,000 units (+39%), is growing fastest of the companies covered. Compare models in our [best electric scooters](/best/best-electric-scooters) list.
+
+**4. Dispatches are not retail.** These numbers are shipments to dealers. In October, Diwali fell late, so retail registrations lagged behind dispatches. November retail data, due later in the month, will show whether customer demand caught up. Read the [October retail breakdown](/news/october-2026-two-wheeler-retail-sales-fada-honda-hero-tvs-bajaj).
+
+## What it means if you're buying
+
+Dealers going into December with full stock usually means year-end offers, especially on commuter bikes and scooters before the model year changes. Before you negotiate, check the real cost with the [on-road price calculator](/tools/on-road-price-calculator) and [EMI calculator](/tools/emi-calculator).
+
+## FAQ
+
+**When are November 2026 two-wheeler sales released?** Companies report on 1 December. Industry-wide dispatch data follows in mid-December, and retail data later in the month.
+
+**Which company is expected to sell the most two-wheelers?** Hero MotoCorp, with about 6.49 lakh units.
+
+**Which company is expected to grow fastest?** Ather Energy, at about 39%. Among the big four, TVS Motor leads at about 19%.
+
+*November 2026 figures are brokerage estimates compiled before the official release. November 2025 figures are company-reported. This article will be updated with official numbers.*`,
+  },
+  {
     slug: 'hero-splendor-plus-price-hike-november-2026-variant-wise-new-prices',
     title: 'Hero Splendor+ Price Hike (Nov 2026): Drum Now ₹78,912, i3S ₹80,045, XTEC from ₹82,418 — Variant-Wise Old vs New Prices',
     excerpt: 'Hero has raised Splendor+ prices by up to ₹3,086. Variant-wise old and new ex-showroom prices, the Flex E85 version at ₹84,042 and what the hike means for commuter buyers.',

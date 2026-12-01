@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="'Segoe UI', system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#090d16"/><stop offset="100%" stop-color="#131c2e"/></linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0284c7"/><stop offset="100%" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#475569"/><stop offset="100%" stop-color="#64748b"/></linearGradient>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#a855f7"/></linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#bg)" rx="16"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#0284c7" rx="2"/>
+  <text x="60" y="56" fill="#f8fafc" font-size="26" font-weight="800" letter-spacing="1">NOVEMBER 2026 TWO-WHEELER SALES <tspan fill="#38bdf8">— PREVIEW</tspan></text>
+  <text x="60" y="86" fill="#94a3b8" font-size="15">Estimated dispatches vs November 2025, compiled from brokerage estimates ahead of the 1 December releases.</text>
+  <line x1="60" y1="106" x2="1140" y2="106" stroke="#334155" stroke-width="1"/>
+  <rect x="310" y="139" width="14" height="14" rx="3" fill="url(#b)"/><text x="332" y="151" fill="#cbd5e1" font-size="13">November 2025</text>
+  <rect x="444" y="139" width="14" height="14" rx="3" fill="url(#a)"/><text x="466" y="151" fill="#cbd5e1" font-size="13">November 2026 estimate</text>
+  <text x="60" y="207.0" fill="#f1f5f9" font-size="17" font-weight="700">Hero MotoCorp</text>
+  <rect x="310" y="173.0" width="521.2" height="26.0" rx="5" fill="url(#b)"/>
+  <text x="841.2" y="191.7" fill="#e2e8f0" font-size="14" font-weight="700">6.04 lakh</text>
+  <rect x="310" y="203.0" width="560.0" height="26.0" rx="5" fill="url(#a)"/>
+  <text x="880.0" y="221.7" fill="#e2e8f0" font-size="14" font-weight="700">~6.49 lakh est. · +7%</text>
+  <text x="60" y="300.0" fill="#f1f5f9" font-size="17" font-weight="700">TVS Motor</text>
+  <rect x="310" y="266.0" width="448.7" height="26.0" rx="5" fill="url(#b)"/>
+  <text x="768.7" y="284.7" fill="#e2e8f0" font-size="14" font-weight="700">5.20 lakh</text>
+  <rect x="310" y="296.0" width="530.7" height="26.0" rx="5" fill="url(#a)"/>
+  <text x="850.7" y="314.7" fill="#e2e8f0" font-size="14" font-weight="700">~6.15 lakh est. · +19%</text>
+  <text x="60" y="393.0" fill="#f1f5f9" font-size="17" font-weight="700">Bajaj Auto</text>
+  <rect x="310" y="359.0" width="390.9" height="26.0" rx="5" fill="url(#b)"/>
+  <text x="710.9" y="377.7" fill="#e2e8f0" font-size="14" font-weight="700">4.53 lakh</text>
+  <rect x="310" y="389.0" width="440.1" height="26.0" rx="5" fill="url(#a)"/>
+  <text x="760.1" y="407.7" fill="#e2e8f0" font-size="14" font-weight="700">~5.10 lakh est. · +13%</text>
+  <text x="60" y="486.0" fill="#f1f5f9" font-size="17" font-weight="700">Royal Enfield</text>
+  <rect x="310" y="452.0" width="86.3" height="26.0" rx="5" fill="url(#b)"/>
+  <text x="406.3" y="470.7" fill="#e2e8f0" font-size="14" font-weight="700">~1.00 lakh</text>
+  <rect x="310" y="482.0" width="102.7" height="26.0" rx="5" fill="url(#a)"/>
+  <text x="422.7" y="500.7" fill="#e2e8f0" font-size="14" font-weight="700">~1.19 lakh est. · +18%</text>
+  <text x="60" y="579.0" fill="#f1f5f9" font-size="17" font-weight="700">Ather Energy</text>
+  <rect x="310" y="545.0" width="20.4" height="26.0" rx="5" fill="url(#b)"/>
+  <text x="340.4" y="563.7" fill="#e2e8f0" font-size="14" font-weight="700">23,700</text>
+  <rect x="310" y="575.0" width="28.5" height="26.0" rx="5" fill="url(#a)"/>
+  <text x="348.5" y="593.7" fill="#e2e8f0" font-size="14" font-weight="700">~33,000 est. · +39%</text>
+  <text x="1140" y="676" fill="#64748b" font-size="13" text-anchor="end">BikeChala Analysis</text>
+</svg>
