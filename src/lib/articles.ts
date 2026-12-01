@@ -21,7 +21,7 @@ export const articles: Article[] = [
     title: 'Royal Enfield Himalayan 750 Launched at ₹4.89 Lakh: Variant-Wise Prices, 55 hp Twin, and How It Undercuts Every 750 Rival',
     excerpt: 'The Himalayan 750 is on sale in India from ₹4,89,490 to ₹6,29,000 ex-showroom, under the BMW F 450 GS and less than half the price of a Transalp. Variant prices, specs, the UK price gap, and who should buy it.',
     category: 'Market Analysis',
-    image: '/images/news/royal-enfield-himalayan-750-india-price-vs-rivals.svg',
+    image: '/images/bikes/royal-enfield-himalayan-450.jpg',
     author: 'BikeChala Team',
     timestamp: new Date('2026-12-01T09:00:00+05:30').getTime(),
     content: `**Royal Enfield has launched the Himalayan 750 in India at ₹4,89,490 (ex-showroom). The top Antarctic Silver version costs ₹6,29,000. The bike was launched on 27 November 2026 at Motoverse in Goa. It uses a new 743cc air/oil-cooled parallel-twin making 55 hp, and it is now Royal Enfield's most affordable 750. Bookings are open at dealers across India, and deliveries have started for riders who booked priority slots at Motoverse.**
@@ -92,7 +92,7 @@ At 224 kg it's no lightweight, so if you're new to big bikes, practise slow-spee
     title: 'BMW M 1000 RR Launched in India at ₹59.90 Lakh: 218 hp, Carbon Winglets 3.0, M Competition Package Standard',
     excerpt: 'The updated BMW M 1000 RR costs ₹59.90 lakh ex-showroom, making it BMW Motorrad\'s most expensive bike in India. It has 218 hp, 194 kg, new carbon winglets and a standard M Competition Package. Specs, what\'s new, and how it compares with the S 1000 RR.',
     category: 'Market Analysis',
-    image: '/images/news/bmw-m-1000-rr-2026-india-launch-specs.svg',
+    image: '/images/bikes/bmw-motorrad-s-1000-rr.jpg',
     author: 'BikeChala Team',
     timestamp: new Date('2026-12-01T08:50:00+05:30').getTime(),
     content: `**BMW Motorrad has launched the updated M 1000 RR in India at ₹59.90 lakh (ex-showroom). It arrives as a fully imported (CBU) bike and is now BMW's most expensive motorcycle on sale in India. Power rises by 6 hp to 218 hp, and the M Competition Package, previously an extra-cost version, is now standard. The bike was launched on 28 November 2026, and bookings are open at BMW Motorrad dealers.**
@@ -148,7 +148,7 @@ The [BMW S 1000 RR](/bikes/bmw-motorrad/s-1000-rr) costs ₹23.75 lakh, so the M
     title: 'November 2026 Two-Wheeler Sales Preview: Market Seen Up 12–15% — TVS Closes In on Hero, Ather Up ~39%',
     excerpt: 'Two-wheeler makers report November 2026 sales today. Estimates put TVS at about 6.15 lakh (+19%), within 34,000 units of Hero (~6.49 lakh), with Royal Enfield up about 18% and Ather up about 39%. Brand-wise estimates and what to watch.',
     category: 'Market Analysis',
-    image: '/images/news/november-2026-two-wheeler-sales-estimates-preview.svg',
+    image: '/images/bikes/hero-splendor-plus.jpg',
     author: 'BikeChala Team',
     timestamp: new Date('2026-12-01T08:40:00+05:30').getTime(),
     content: `**Two-wheeler makers release their November 2026 sales today, 1 December. Estimates compiled ahead of the release point to two-wheeler dispatches growing 12–15% year-on-year, faster than passenger cars. The standout is TVS Motor. At an estimated 6.15 lakh units (+19%), it would finish within about 34,000 units of market leader Hero MotoCorp.**
