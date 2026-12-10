@@ -17,6 +17,92 @@ const at = (iso: string) => new Date(`${iso}T09:00:00+05:30`).getTime();
  */
 export const articles: Article[] = [
   {
+    slug: 'november-2026-two-wheeler-sales-results-honda-hero-tvs-bajaj-royal-enfield-retail-record',
+    title: 'November 2026 Two-Wheeler Sales: Honda Leads, Hero Falls 8%, TVS Within 2,225 Units, Retail Hits a Record 33.85 Lakh',
+    excerpt: 'Company-reported November 2026 dispatches for Honda, Hero, TVS, Bajaj and Royal Enfield, how our estimates compared, and why record showroom registrations (up 28%) point to a different December.',
+    category: 'Market Analysis',
+    image: '/images/bikes/honda-activa-125.jpg',
+    author: 'BikeChala Team',
+    timestamp: new Date('2026-12-10T13:30:00+05:30').getTime(),
+    content: `**Honda Motorcycle & Scooter India was the biggest two-wheeler maker in November 2026, with 5,94,282 units dispatched. Hero MotoCorp fell 8% to 5,57,335, and TVS Motor, at 5,55,110 two-wheelers, finished just 2,225 units behind Hero. Bajaj Auto was flat and Royal Enfield grew 10%. At the showroom it was a different picture: dealers registered a record 33.85 lakh two-wheelers, up 28%.**
+
+![November 2026 two-wheeler dispatches for Honda, Hero, TVS, Bajaj and Royal Enfield compared with November 2025 | BikeChala Analysis](/images/news/november-2026-two-wheeler-dispatches-actual-by-brand.svg)
+
+## November 2026 dispatches by company
+
+| Company | Nov 2026 | Nov 2025 | Change |
+| :--- | :--- | :--- | :--- |
+| Honda Motorcycle & Scooter India | 5,94,282 | 5,91,154 | +0.5% |
+| Hero MotoCorp | 5,57,335 | 6,04,490 | -8% |
+| TVS Motor (two-wheelers) | 5,55,110 | 4,97,841 | +12% |
+| Bajaj Auto (two-wheelers) | 3,82,099 | 3,79,714 | +1% |
+| Royal Enfield | 1,10,769 | 1,00,670 | +10% |
+
+These are dispatches to dealers and exporters, and each figure includes exports. TVS's total of 5,81,063 also counts three-wheelers, so we use its two-wheeler number here. Bajaj's total of 4,54,935 includes commercial vehicles for the same reason.
+
+## What each company reported
+
+- **Honda:** Domestic dispatches slipped 0.6% to 5,30,197, while exports rose 11% to 64,085. The company said it adjusted dispatches after building inventory before the festive season.
+- **Hero MotoCorp:** Domestic dispatches fell to 5,29,066 from 5,70,520, and exports to 28,269 from 33,970. Motorcycles fell to 4,88,159 from 5,39,128, but scooters rose to 69,176 from 65,362. VIDA electric dispatches were 24,708.
+- **TVS Motor:** Domestic two-wheelers grew 10% to 4,00,526 and exports of two-wheelers grew 17% to 1,54,584. Electric two-wheelers were up 54% at 58,950.
+- **Bajaj Auto:** Domestic two-wheelers fell 11% to 1,80,333, held up by exports, which grew 14% to 2,01,766. More than half of its two-wheelers went abroad this month.
+- **Royal Enfield:** Domestic sales grew 13% to 1,01,926, while exports fell 14% to 8,843. The Himalayan 750 launched on 27 November, so it had almost no effect on these numbers.
+
+## How our estimates did
+
+Our [1 December preview](/news/november-2026-two-wheeler-sales-preview-hero-tvs-bajaj-royal-enfield-ather-estimates) used pre-release estimates, and several were too high:
+
+| Company | Estimate | Actual |
+| :--- | :--- | :--- |
+| Hero MotoCorp | +7% | -8% |
+| TVS Motor | +19% | +12% |
+| Bajaj Auto | +13% | +1% |
+| Royal Enfield | +18% | +10% |
+
+Every brand came in below the estimate, and Hero shrank instead of growing.
+
+## Retail was far stronger than dispatches
+
+Dealer registrations tracked by FADA tell a different story from the dispatch numbers:
+
+| Brand | Nov 2026 retail | Change | Share |
+| :--- | :--- | :--- | :--- |
+| Hero MotoCorp | 11,94,438 | +32.7% | 35.3% |
+| Honda | 8,57,634 | +34.1% | 25.3% |
+| TVS Motor | 6,19,922 | +34.0% | 18.3% |
+| Bajaj Auto | 2,91,951 | +7.8% | 8.6% |
+| Royal Enfield | 1,19,304 | -2.9% | 3.5% |
+| Suzuki | 1,16,159 | +4.5% | 3.4% |
+| Yamaha | 90,459 | +23.4% | 2.7% |
+| Ather Energy | 32,818 | +48.0% | 1.0% |
+
+Total retail was 33,85,408 units, up 28% from 26,44,230. Hero, Honda and TVS together took about 79% of the market.
+
+Retail ran well ahead of dispatches. That fits Honda's comment about pre-festive stock: dealers sold units they were already holding after Diwali, so makers had less reason to ship more. It also means showrooms may be thinner going into December than the dispatch numbers suggest. Royal Enfield is the exception, with retail down 2.9% while dispatches rose 10%.
+
+## What it means if you're buying
+
+- **Commuter bikes and scooters:** after a record month, dealers have less old stock to clear, so expect fewer deep discounts on Honda, Hero and TVS models in the next few weeks. Ask for any year-end offer in writing.
+- **Electric scooters:** TVS and Ather both grew by about half. Compare running costs with our [best electric scooters](/best/best-electric-scooters) list.
+- **Royal Enfield:** weaker retail may give you room to negotiate on accessories. The Himalayan 750 is the new bike to watch from December.
+
+Check what a bike really costs with the [on-road price calculator](/tools/on-road-price-calculator) and [EMI calculator](/tools/emi-calculator). To see how October's retail compared, read our [October retail breakdown](/news/october-2026-two-wheeler-retail-sales-fada-honda-hero-tvs-bajaj).
+
+## FAQ
+
+**Which company sold the most two-wheelers in November 2026?** Honda Motorcycle & Scooter India dispatched the most, at 5,94,282 units. At the showroom, Hero MotoCorp registered the most, at 11,94,438.
+
+**Did Hero MotoCorp sales fall in November 2026?** Dispatches fell 8% to 5,57,335 units. Retail registrations rose about 33%.
+
+**How close are TVS and Hero?** TVS dispatched 5,55,110 two-wheelers against Hero's 5,57,335, a gap of 2,225 units.
+
+**How many two-wheelers were registered in November 2026?** 33,85,408, up 28% from November 2025.
+
+**When will industry-wide dispatch numbers come out?** SIAM usually publishes them in mid-December.
+
+*Dispatch figures are from company sales announcements by Honda Motorcycle & Scooter India, Hero MotoCorp, TVS Motor, Bajaj Auto and Royal Enfield, published on 1 December 2026. Retail figures are FADA registration data. Shares, rankings and the Hero-TVS gap are BikeChala calculations. Company totals include exports.*`,
+  },
+  {
     slug: 'royal-enfield-himalayan-750-launched-india-price-4-89-lakh-variants-specs-rivals',
     title: 'Royal Enfield Himalayan 750 Launched at ₹4.89 Lakh: Variant-Wise Prices, 55 hp Twin, and How It Undercuts Every 750 Rival',
     excerpt: 'The Himalayan 750 is on sale in India from ₹4,89,490 to ₹6,29,000 ex-showroom, under the BMW F 450 GS and less than half the price of a Transalp. Variant prices, specs, the UK price gap, and who should buy it.',
@@ -165,7 +251,7 @@ The [BMW S 1000 RR](/bikes/bmw-motorrad/s-1000-rr) costs ₹23.75 lakh, so the M
 | Royal Enfield | ~1.00 lakh | ~1.19 lakh | +18% |
 | Ather Energy | 23,700 | ~33,000 | +39% |
 
-These are estimates, not company figures. We will update this article with official numbers as each company reports them. Company totals can include exports, so read each release carefully before comparing brands.
+These were estimates, not company figures. The actual numbers are in our [November 2026 sales results](/news/november-2026-two-wheeler-sales-results-honda-hero-tvs-bajaj-royal-enfield-retail-record). Company totals can include exports, so read each release carefully before comparing brands.
 
 ## What to watch
 
