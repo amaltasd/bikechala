@@ -17,6 +17,59 @@ const at = (iso: string) => new Date(`${iso}T09:00:00+05:30`).getTime();
  */
 export const articles: Article[] = [
   {
+    slug: 'bajaj-dominar-400-tft-update-launched-price-2-14-lakh-google-maps-usb-c',
+    title: 'New Bajaj Dominar 400 Launched at ₹2.14 Lakh: 5-Inch TFT, Google Maps Mirroring and USB-C',
+    excerpt: 'Bajaj has updated the Dominar 400 with a TFT console, navigation mirroring and a Type-C port for about ₹3,000 more. What changed, what did not, and rival prices.',
+    category: 'Market Analysis',
+    image: '/images/bikes/bajaj-dominar-400.jpg',
+    author: 'BikeChala Team',
+    timestamp: new Date('2026-12-17T20:30:00+05:30').getTime(),
+    content: `**Bajaj Auto has updated the Dominar 400 with a 5-inch TFT console, Google Maps mirroring over Bluetooth and a USB Type-C charging port. It costs ₹2.14 lakh ex-showroom Delhi, just under ₹3,000 more than the outgoing bike. The 349 cc engine and the chassis are unchanged.**
+
+## What is new on the Dominar 400
+
+| Item | Before | Now |
+| :--- | :--- | :--- |
+| Instrument console | Colour LCD | 5-inch TFT |
+| Navigation | None on the console | Google Maps mirroring |
+| Phone features | Basic | Music control and document storage over Bluetooth |
+| Charging port | USB Type-A | USB Type-C |
+| Price (ex-showroom Delhi) | About ₹2.14 lakh less ₹3,000 | ₹2.14 lakh |
+
+Bajaj says the rest of the bike is unchanged, so this is a feature update and not a new model.
+
+## Engine and hardware
+
+| Item | Figure |
+| :--- | :--- |
+| Engine | 349 cc, single-cylinder |
+| Power | 40 hp at 9,000 rpm |
+| Torque | 33 Nm at 7,500 rpm |
+| Front suspension | 43 mm USD fork |
+| Rear suspension | Monoshock |
+| Brakes | 320 mm front disc, 230 mm rear disc |
+
+## Is the update worth it?
+
+For a bike that is often used on highways, turn-by-turn directions on the console remove the need for a handlebar phone mount, and the Type-C port suits current phones. If you already own a Dominar 400, nothing about the engine or ride changes, so there is no reason to upgrade. If you were about to buy one, the extra ₹3,000 or so is small for the TFT.
+
+## Rivals at a similar price
+
+Bikes in the same ₹2 lakh to ₹2.1 lakh range include the Royal Enfield Meteor 350 (from ₹1.96 lakh), the Honda XR300 Rally (from ₹2.08 lakh), the Jawa 42 Bobber All Stars (₹2.09 lakh), the Triumph Speed T4 (₹2.09 lakh) and the QJ Motor SRC 500 (₹2.10 lakh). They are different kinds of bikes, so compare them by how you ride.
+
+## FAQ
+
+**What is the new Bajaj Dominar 400 price?** ₹2.14 lakh, ex-showroom Delhi.
+
+**Does it have navigation?** Yes. The TFT mirrors Google Maps from your phone over Bluetooth.
+
+**Has the engine changed?** No. It is the same 349 cc motor, with 40 hp and 33 Nm.
+
+**Does it have a USB Type-C port?** Yes, it replaces the Type-A socket.
+
+*Price, features and specifications are from Bajaj Auto's launch announcement of 2 December 2026. Rival prices are current listings and may change.*`,
+  },
+  {
     slug: 'november-2026-two-wheeler-sales-results-honda-hero-tvs-bajaj-royal-enfield-retail-record',
     title: 'November 2026 Two-Wheeler Sales: Honda Leads, Hero Falls 8%, TVS Within 2,225 Units, Retail Hits a Record 33.85 Lakh',
     excerpt: 'Company-reported November 2026 dispatches for Honda, Hero, TVS, Bajaj and Royal Enfield, how our estimates compared, and why record showroom registrations (up 28%) point to a different December.',
